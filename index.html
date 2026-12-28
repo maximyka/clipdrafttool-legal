@@ -3,18 +3,41 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ClipDraftTool — Legal</title>
+  <title>ClipDraftTool — Stream clip editor and TikTok publishing utility</title>
   <style>
-    body { font-family: system-ui, -apple-system, Segoe UI, sans-serif; max-width: 760px; margin: 48px auto; padding: 0 20px; line-height: 1.55; color: #222; }
+    body { font-family: system-ui, -apple-system, Segoe UI, sans-serif; max-width: 820px; margin: 48px auto; padding: 0 20px; line-height: 1.6; color: #222; }
+    h1 { margin-bottom: 4px; }
+    h2 { margin-top: 32px; }
+    .lead { font-size: 1.08em; color: #333; }
     a { color: #0a58ca; }
+    footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid #ddd; color: #555; }
   </style>
 </head>
 <body>
   <h1>ClipDraftTool</h1>
-  <p>ClipDraftTool is a personal utility for processing stream recordings and publishing selected clips to the user's own TikTok account.</p>
+  <p class="lead">A personal desktop utility that helps a streamer turn their own stream recordings into short vertical clips and publish selected clips to their own TikTok account.</p>
+
+  <h2>What ClipDraftTool does</h2>
+  <ul>
+    <li>Processes the user's local or downloaded stream recordings and finds short, self-contained moments.</li>
+    <li>Exports vertical clips with generated titles and hashtags.</li>
+    <li>Lets the user connect their own TikTok account through TikTok Login Kit.</li>
+    <li>Publishes a selected clip through TikTok Content Posting API Direct Post after the user chooses privacy and interaction settings and explicitly confirms the Music Usage Confirmation.</li>
+  </ul>
+
+  <h2>How TikTok is used</h2>
+  <p><strong>Login Kit</strong> authorizes the user's own TikTok account. The <code>user.info.basic</code> scope is used to show the connected account's nickname and identify which account is authorized.</p>
+  <p><strong>Content Posting API — Direct Post</strong> uses the <code>video.publish</code> scope. Before publishing, ClipDraftTool requests <code>creator_info</code> to show available privacy levels and interaction options. A clip is sent only after the user explicitly confirms the privacy settings and Music Usage Confirmation. ClipDraftTool does not publish without the user's consent.</p>
+  <p>The application runs locally on the user's device. OAuth tokens and settings are stored locally, video files are uploaded directly from the user's device to TikTok, and data is not sold or shared with third parties.</p>
+
+  <h2>Legal</h2>
   <ul>
     <li><a href="terms.html">Terms of Service</a></li>
     <li><a href="privacy.html">Privacy Policy</a></li>
   </ul>
+
+  <footer>
+    Contact: <a href="mailto:84660218+maximyka@users.noreply.github.com">84660218+maximyka@users.noreply.github.com</a>
+  </footer>
 </body>
 </html>
